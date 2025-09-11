@@ -1,5 +1,3 @@
-# How to add a new site integration
-
 This extension injects a small Servarr search icon into third-party sites (IMDb, TMDb, Trakt, etc.). When clicked, it sends a search term (optionally with an ID prefix like `imdb:` or `tmdb:`) to the user’s chosen Servarr app (Sonarr, Radarr, Lidarr, Readarr).
 
 Integrations are defined entirely in **`content_script.js`** in a top-level `integrations` array. Each entry describes:
@@ -13,6 +11,8 @@ Integrations are defined entirely in **`content_script.js`** in a top-level `int
 There’s also a simple registry in **`core.js`** that lists integrations in the settings UI (id, name, logo, enabled flag).
 
 ---
+
+# How to add a new site integration
 
 ## 1) Add the integration entry (content_script.js)
 
