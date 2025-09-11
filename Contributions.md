@@ -1,5 +1,3 @@
-# Contributing
-
 Contributions of all kinds are welcome — new integrations, bug fixes, documentation, or feature ideas.
 
 ---
