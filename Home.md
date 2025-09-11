@@ -1,4 +1,4 @@
-Welcome to the wiki for **Servarr Auto Search**, a browser extension for Chromium and Firefox that brings one-click integration between your favorite media sites and your Servarr apps (Sonarr, Radarr, Lidarr, Readarr).
+Welcome to the wiki for **Servarr Auto Search**, a browser extension for Chromium and Firefox that brings one-click integration between your favourite media sites and your Servarr apps (Sonarr, Radarr, Lidarr, Readarr).
 
 ---
 
@@ -30,7 +30,7 @@ Once installed, open the **options page** to configure your instance URLs. If yo
 
 ## Key wiki sections
 
-- **[Adding a new site integration](./Adding-a-site-integration)**  
+- **[Adding a new site integration](./Site-integrations)**  
 - **[Advanced settings](./Advanced-settings)**  
 - **[Testing integrations](./Testing-integrations)**  
 - **[Contributing](./Contributing)**  
