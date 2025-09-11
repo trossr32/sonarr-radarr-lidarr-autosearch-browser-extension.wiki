@@ -1,5 +1,3 @@
-# Servarr Auto Search Wiki
-
 Welcome to the wiki for **Servarr Auto Search**, a browser extension for Chromium and Firefox that brings one-click integration between your favorite media sites and your Servarr apps (Sonarr, Radarr, Lidarr, Readarr).
 
 ---
