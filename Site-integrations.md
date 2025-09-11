@@ -187,6 +187,7 @@ Add an entry to `defaultSettings.integrations` in `core.js`:
 - [ ] Tested pages load with correct icons
 - [ ] Debugged in console
 - [ ] Added logo image to repo
+- [ ] Create your pull request against the `staging` branch
 
 ---
 
