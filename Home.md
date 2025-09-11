@@ -54,7 +54,7 @@ Contributions are welcome! You can:
 
 If the extension helps you out, you can:
 
-Help everyone by adding new features or fixing a bug. See [Contributions](./Contributions).
+Help everyone by adding new features or fixing a bug. See [Contributing](./Contributing).
 
 :star: :star: Give the repo a star :star: :star:
 
