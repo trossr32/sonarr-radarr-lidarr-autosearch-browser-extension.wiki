@@ -1,5 +1,3 @@
-# Advanced settings
-
 The extension has sensible defaults for Sonarr, Radarr, Lidarr, and Readarr, but you can override them if your instance behaves differently or if you’re running an older version.
 
 ---
