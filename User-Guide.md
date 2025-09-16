@@ -213,8 +213,6 @@ To migrate settings:
 2. Copy JSON entries for this extension.
 3. Paste/import manually on another profile (future UI export may be added).
 
-(Planned Enhancement): A one‑click export/import function; track GitHub issues for progress.
-
 ---
 
 ## 12. Frequently Asked Questions (FAQ)
