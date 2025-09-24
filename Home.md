@@ -30,8 +30,8 @@ Once installed, open the **options page** to configure your instance URLs. If yo
 
 ## Key wiki sections
 
-- **[Adding a new site integration](./Site-integrations)**  
-- **[Advanced settings](./Advanced-settings)**  
+- **[User guide](./User-Guide)**  
+- **[Adding a new site integration](./Site-integrations)**
 - **[Testing integrations](./Testing-integrations)**  
 - **[Contributing](./Contributing)**  
 
