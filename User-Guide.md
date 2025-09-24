@@ -2,7 +2,7 @@ This guide explains the available settings in the Servarr Auto‑Search browser 
 
 ---
 
-## 1. Overview
+## Overview
 
 The extension detects media titles on supported websites and lets you instantly send them to your Servarr applications (Sonarr, Radarr, Lidarr, Readarr) without copying and pasting. You can optionally inject a floating or anchored action icon on pages, add right‑click context menu items, and customize appearance and behaviour.
 
@@ -10,7 +10,7 @@ All configuration is stored locally via the browser extension storage API. No te
 
 ---
 
-## 2. Installation / Loading
+## Installation / Loading
 
 ### All browsers
 
@@ -32,17 +32,19 @@ Visit the web store for your browser (Chrome Web Store, Microsoft Edge Add-ons, 
 
 ---
 
-## 3. Quick Start
+## Quick Start
 
 1. Open the extension's Options page (click the extension icon -> `settings` or right‑click the toolbar icon → `Options` / `Manage Extension`).
-2. On the first **Settings** tab, add at least one Servarr instance (Sonarr / Radarr / Lidarr / Readarr). Provide:
+2. On the **Settings** tab, add at least one Servarr instance (Sonarr / Radarr / Lidarr / Readarr). Provide:
    - Base URL (including protocol) – e.g. `http://localhost:8989`
    - API Key (from the target application's UI) – optional but required for auto population.
 3. Toggle the instance ON so the extension will use it.
-4. (Optional) Open **Advanced** and enable `Auto populate from API` to automatically determine version / selectors.
+4. (Optional) Show **Advanced settings** and enable `Auto populate from API` to automatically determine version / selectors.
 5. Visit a supported media site (e.g. IMDb, TMDb, Trakt). You should see inline action buttons or the injected icon (if enabled) allowing you to send items to Servarr.
 
 If nothing appears, check the **Debug** tab and the Troubleshooting section below.
+
+> **Note:** Advanced options now live *inside the Settings tab*. Use the **Show advanced** button to reveal the advanced section under each site card (beneath the Icon palette).
 
 ---
 
@@ -57,15 +59,22 @@ Core instance configuration.
 | Instance Enable Toggle | Activates this Servarr integration. | You can enable multiple simultaneous instances (e.g. Sonarr + Radarr). |
 | Base URL | Root address of the application. | Must match your deployment (http/https, port). |
 | API Key | Enables authenticated API calls. | Required for auto population & some actions. Stored only locally. |
+| Display name | The label shown in icons and menus. | Click the name in the site card header to rename. |
+| Add instance button | Create a new Sonarr/Radarr/Lidarr/Readarr entry. | Button at the top-right of the Settings tab. |
+| Remove (trash icon) | Delete an instance. | Permanently removes the site from your settings. |
+| Grant permissions button | Opens a prompt to allow the extension to access the specified Servarr domain. | Required for detection on Servarr pages for auto-searching. |
 
 Helper Text: If `Auto populate from API` (Advanced) is ON and an API key is set, advanced selector fields will be fetched and filled automatically; otherwise defaults are used.
 
-### 4.2 Advanced
+### 4.2 Advanced (inside Settings)
+
+Advanced options are now shown **within the Settings tab**. Toggle the **Show advanced** button to reveal or hide the advanced section for each site (it appears under the Icon palette).
 
 Controls automatic selector and version detection.
 
 | Setting | Description | When to Disable |
 |---------|-------------|-----------------|
+| Icon palette (foreground / background) | Customize the Servarr icon colours per site. | Changes save immediately; **Reset colours** restores defaults. |
 | Auto populate from API | Calls version / capability endpoints to infer correct selectors or paths. | If your server blocks the request or populates incorrect values. |
 | Manual Overrides (fields below) | (Visible when auto population is OFF) Provide explicit path / version selectors. | Use when custom reverse proxies or non‑standard ports cause detection to fail. |
 
@@ -96,7 +105,7 @@ Controls injected page action icon appearance/placement.
 | Side offset unit (`#toggle-side-offset`) | Unit for horizontal offset distance. | px / % |
 | Position offset unit (`#toggle-position-offset`) | Unit for vertical offset distance. | px / % |
 | Offset numeric inputs | Distance values for side / position. | Number + chosen unit |
-| Colour picker | Icon / accent colour. | Any valid colour |
+| Colour picker | Icon background colour. | Any valid colour |
 
 Behavioural Logic:
 
@@ -121,13 +130,19 @@ Diagnostics & logging.
 
 | Control | Purpose |
 |---------|---------|
-| Turn on console logging (`#toggle-debug`) | Writes verbose logs (detection, API attempts) to the browser devtools console. |
+| Turn on console logging | Writes verbose logs (detection, API attempts) to the browser devtools console. |
 
 Only enable while troubleshooting; logging adds minor overhead.
 
-### 4.7 GitHub & Support
+### 4.7 Permissions
 
-Provides direct links to both the project repository (where you can report issues or view the source code) and support options. No functional settings.
+Shows all permissions currently granted to the extension. You may need to re‑grant permissions if you change your Servarr instance URLs.
+
+Some permissions are mandatory. Any non‑mandatory permissions can be revoked, but certain features may stop working.
+
+### 4.8 Support
+
+This section contains helpful external links only – there are no settings to toggle here and nothing you do in this section changes the extension's behaviour.
 
 ---
 
@@ -253,12 +268,6 @@ See `CHANGELOG.md` for version history, additions, fixes, and migration notes.
 | Anchored Icon | Icon positioned relative to page/window edges with fixed offsets. |
 | Floating Icon | Alternative layout style; still edge-based but with different enable/disable logic for offset controls. |
 | Probe | A lightweight API request used to determine availability or version info. |
-
----
-
-## 16. Version
-
-This document applies to extension version 2.13.x (Tailwind UI rewrite generation). Future versions may extend settings; consult CHANGELOG for deltas.
 
 ---
 
