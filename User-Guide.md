@@ -207,7 +207,7 @@ If no menu items appear, ensure the Context Menu feature is enabled and the inst
 | Context menu missing | Re-toggle context menu feature; reload the page. |
 | Settings not saving | Ensure no private / ephemeral browsing session clearing storage; look for errors in console. |
 
-Reset Approach: Manually remove and re-add the extension (or clear extension storage via browser devtools → Application → Storage → Extension Storage) to restore defaults.
+Reset Approach: Use **Reset settings** on the Backup & restore tab of the options page to restore defaults (see [Backup / Migration](#11-backup--migration)).
 
 ---
 
@@ -222,11 +222,34 @@ Reset Approach: Manually remove and re-add the extension (or clear extension sto
 
 ## 11. Backup / Migration
 
-To migrate settings:
+Settings can be backed up, restored and reset from the **Backup & restore** tab on the extension's options page.
 
-1. Open the browser's extension storage viewer (DevTools > Application > Storage).
-2. Copy JSON entries for this extension.
-3. Paste/import manually on another profile (future UI export may be added).
+### Backup
+
+Click **Download backup** to export your current settings to a JSON file named `servarr-autosearch-settings-<timestamp>.json`. The file wraps your settings in a schema-versioned envelope (export date, extension version and schema version) so it can be validated when restored later.
+
+> ⚠️ The backup file contains the API keys of any configured Servarr instances — store it securely.
+
+### Restore
+
+1. Choose a previously saved backup file with the file picker.
+2. (Optional) Click **Preview changes** to see exactly what will be added, removed or changed before applying anything. The preview updates if you toggle the merge/replace mode.
+3. Choose the mode: by default the backup is **merged** into your current settings; tick *Replace existing settings instead of merging* to overwrite everything with the file's contents instead.
+4. Click **Restore** and confirm. Settings apply immediately and all options tabs refresh — no reload required.
+
+Notes:
+
+- Both current (envelope) backups and legacy plain-JSON settings exports are accepted; legacy files import with a warning.
+- Files are validated before import (settings structure must be intact); invalid files are rejected with the reason shown.
+- A backup created by a newer version of the extension warns before importing; one from an older version is normalized on import.
+
+### Reset
+
+**Reset settings** restores every setting to its default value (with a confirmation prompt). This cannot be undone, so take a backup first.
+
+### Migrating to another browser or profile
+
+Download a backup in the source browser, then restore it from the options page in the target browser. This works across Chromium browsers and Firefox.
 
 ---
 
