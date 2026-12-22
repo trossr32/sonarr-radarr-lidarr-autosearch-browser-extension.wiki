@@ -6,8 +6,8 @@ Welcome to the wiki for **Servarr Auto Search**, a browser extension for Chromiu
 
 ## What the extension does
 
-- **Auto-populate Servarr search pages**  
-  Append a term to your `/add/new` URL and the extension fills the search field and triggers a search automatically.
+- **Search Servarr from the address bar**  
+  Append a term to your `/add/new` URL and the extension turns it into a search automatically.
 
 - **Right-click context menu search**  
   Highlight text on any page, right-click, and send it straight to Sonarr, Radarr, Lidarr, or Readarr.
@@ -16,7 +16,7 @@ Welcome to the wiki for **Servarr Auto Search**, a browser extension for Chromiu
   Adds Servarr icons to sites like IMDb, TMDb, TVDb, Trakt, MusicBrainz, Letterboxd, Rotten Tomatoes, Prime Video, and many more. A single click jumps you into the right Servarr search with the correct ID or title.
 
 - **Customizable settings**  
-  Toggle integrations, configure your Servarr instance URLs and API keys, and fine-tune advanced selectors when needed.
+  Toggle integrations, configure your Servarr instance URLs and API keys, give each instance its own icon, and fine-tune the advanced settings when needed.
 
 ---
 
